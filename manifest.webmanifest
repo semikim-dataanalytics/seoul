@@ -1,0 +1,1 @@
+{"name": "Seoul 2026", "short_name": "Seoul 2026", "start_url": "./", "display": "standalone", "background_color": "#111320", "theme_color": "#111320", "icons": [{"src": "./icon.png", "sizes": "512x512", "type": "image/png"}, {"src": "./apple.png", "sizes": "180x180", "type": "image/png"}]}
